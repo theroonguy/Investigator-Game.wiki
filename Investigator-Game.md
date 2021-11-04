@@ -6,3 +6,4 @@ You are a famous, one-of-a-kind investigator! You fly around a fantastical world
 
 Throughout your travels, you can visit various towns and talk to a lot of different people, make friends or enemies. You also meet a lot of different animals, most of which you can keep on board as pets/companions.
 
+[Methodology](https://github.com/Xystikon/Investigator-Game/wiki/Methodology)
