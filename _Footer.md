@@ -1,1 +1,0 @@
-[Home Page](https://github.com/Xystikon/Investigator-Game/wiki/Home)
