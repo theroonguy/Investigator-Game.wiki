@@ -1,7 +1,7 @@
 The Storyline of the Investigator Game
 ***
 
-![Hooks](https://github.com/Xystikon/Investigator-Game/wiki/Hooks)
+[Hooks](https://github.com/Xystikon/Investigator-Game/wiki/Hooks)
 
 [Storyline 1](https://github.com/Xystikon/Investigator-Game/wiki/Storyline-01)
 
