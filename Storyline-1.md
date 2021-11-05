@@ -1,1 +1,2 @@
-The story of the game
+# Storyline 1
+**Synopsis:** 
