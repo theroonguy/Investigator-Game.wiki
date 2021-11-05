@@ -3,5 +3,7 @@ You're sitting at a booth by yourself (in first person). You can hear soft waves
 
 You're now climbing out of the edge of a forest. You are prompted to move (with WASD) and as you move down the hill, you come across an airship that is broken and aflame, wrecked on the plains. You walk up to the airship, and you notice a man lying down on the ground, bleeding. You talk to him, and he's clearly about to die, but he tells you that you need to repair his airship and complete his mission. It's a mysterious request, but before you can ask him anything, he dies.
 
+(Why is he walking in a forest from a story perspective?)
+
 ## Chapter 1 - The Airship
 You can wander around now, and soon enough you stumble onto a quaint town that you've never seen before.
