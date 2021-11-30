@@ -14,5 +14,5 @@ MC and Queen have already been working together for a while
 
 lancer:
 - a lil shady
-- unusual urge to steal random things (kleptomania)
+- unusual urge to steal random things (kleptomania?)
 - former criminal
