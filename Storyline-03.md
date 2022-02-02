@@ -19,21 +19,13 @@ The news of the investigator's unfortunate decision to leave the town stranded h
 
 **What does the investigator do?** To solve this problem, the investigator realizes that he has to regain the trust of the public. The public tells the Investigator that if he really cared about the commoners, he would give up the airship and do his work next to the people. He does just that, and as he regains the trust of the public, he goes directly back to his investigations. He realizes how his fame and wealth got to his head, and how working with other people is essential to not only be efficient, but also to be kept in check.
 
-# Braindump
+# Brain dump
 - Investigator starts off in a train driving across the ocean at sunset. Investigator picks up a newspaper and reads it, seeing the headline as something relating to a natural disaster destroying a town. A man next to him says something about how horrible the incident was. The Investigator knows what he's done, but the audience doesn't. The Investigator feels feels uncomfortable, knowing that what he did was wrong, and so he stands up and takes a walk along the train.
 
 # Story Circle Brainstorming
-## Act 1
+![](https://cdn2.slidemodel.com/wp-content/uploads/21033-01-dan-harmon-story-circle-diagram-for-powerpoint-2.jpg)
 
-
-1: 
-2:
-3:
-4:
-5:
-6:
-7:
-8:
-## Act 2 Part 1
-## Act 2 Part 2
-## Act 3
+1: The protagonist is introduced as a very popular and wealthy investigator. However, early into the story, the investigator finds his house burnt down and all his belongings gone.
+2: The protagonist wants to find the criminals who destroyed his house and bring them to justice.
+3: The protagonist ventures out to find the criminals.
+4: The protagonist gathers 
