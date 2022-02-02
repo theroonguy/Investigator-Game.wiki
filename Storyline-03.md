@@ -1,3 +1,4 @@
+# Brainstorming
 The story is centered around an investigator, who is incredibly famous and has a massive amount of wealth, and who travels around using a large airship. 
 
 **Why does the investigator investigate?** Because of the immense wealth and fame he gains from it.
@@ -17,3 +18,5 @@ As the investigator finds more of these people and we learn about each one of th
 The news of the investigator's unfortunate decision to leave the town stranded had begun to spread rapidly. His momentum as a world-famous investigator had suddenly shifted into one of a publicly hated figure. He became unwelcome everywhere. 
 
 **What does the investigator do?** To solve this problem, the investigator realizes that he has to regain the trust of the public. The public tells the Investigator that if he really cared about the commoners, he would give up the airship and do his work next to the people. He does just that, and as he regains the trust of the public, he goes directly back to his investigations. He realizes how his fame and wealth got to his head, and how working with other people is essential to not only be efficient, but also to be kept in check.
+
+# Second-Level Brainstorming
