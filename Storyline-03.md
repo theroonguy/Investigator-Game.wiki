@@ -19,4 +19,21 @@ The news of the investigator's unfortunate decision to leave the town stranded h
 
 **What does the investigator do?** To solve this problem, the investigator realizes that he has to regain the trust of the public. The public tells the Investigator that if he really cared about the commoners, he would give up the airship and do his work next to the people. He does just that, and as he regains the trust of the public, he goes directly back to his investigations. He realizes how his fame and wealth got to his head, and how working with other people is essential to not only be efficient, but also to be kept in check.
 
-# Second-Level Brainstorming
+# Braindump
+- Investigator starts off in a train driving across the ocean at sunset. Investigator picks up a newspaper and reads it, seeing the headline as something relating to a natural disaster destroying a town. A man next to him says something about how horrible the incident was. The Investigator knows what he's done, but the audience doesn't. The Investigator feels feels uncomfortable, knowing that what he did was wrong, and so he stands up and takes a walk along the train.
+
+# Story Circle Brainstorming
+## Act 1
+
+
+1: 
+2:
+3:
+4:
+5:
+6:
+7:
+8:
+## Act 2 Part 1
+## Act 2 Part 2
+## Act 3
