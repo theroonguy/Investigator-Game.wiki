@@ -21,6 +21,8 @@ The Investigator is approached by a wealthy client with a LOT of money to spend 
 - Possibility 1: The client is requesting the Investigator to report someone who is stealing from them, but it turns out the person is stealing out of desperation for themselves/their family because of poverty. The family gets revenge by burning the Investigator's house.
 - Possibility 2: The client is requesting the Investigator to shut down the beginnings of a religion by imprisoning their religious leader. The fanatics revolt by burning his house down.
 
+**Something to consider:** Is whatever the Investigator does worth it for a group of people to go through the effort to *burn* down his house?
+
 ### Bribed Investigator Plot
 The Investigator is approached by a wealthy client who worries that their public view will be distorted by a group of people trying to spread propaganda. The Investigator is offered a hefty sum to find the group of people. The Investigator does this, even though he realizes that the group is actually giving accurate facts about this wealthy client who is actually a horrible person, all for the money. Later, another part of the group finds out that the Investigator is related to this wealthy client, and burns BOTH of their houses down.
 
