@@ -1,7 +1,7 @@
-[Home](https://github.com/Xystikon/Investigator-Game/wiki/Home)
+[[Home]]
 
-[Storyline Brainstorming](https://github.com/Xystikon/Investigator-Game/wiki/Storyline)
+[[Storyline Brainstorming]]
 
 ***
 
-[Archives](https://github.com/Xystikon/Investigator-Game/wiki/Archives)
+[[Archives]]
