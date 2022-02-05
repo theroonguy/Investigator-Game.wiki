@@ -37,11 +37,3 @@ The news of the investigator's unfortunate decision to leave the town stranded h
 
 # Brain dump
 - Investigator starts off in a train driving across the ocean at sunset. Investigator picks up a newspaper and reads it, seeing the headline as something relating to a natural disaster destroying a town. A man next to him says something about how horrible the incident was. The Investigator knows what he's done, but the audience doesn't. The Investigator feels feels uncomfortable, knowing that what he did was wrong, and so he stands up and takes a walk along the train.
-
-# Story Circle Brainstorming
-![](https://cdn2.slidemodel.com/wp-content/uploads/21033-01-dan-harmon-story-circle-diagram-for-powerpoint-2.jpg)
-
-1: The protagonist is introduced as a very popular and wealthy investigator. However, early into the story, the investigator finds his house burnt down and all his belongings gone.
-2: The protagonist wants to find the criminals who destroyed his house and bring them to justice.
-3: The protagonist ventures out to find the criminals.
-4: The protagonist gathers 
