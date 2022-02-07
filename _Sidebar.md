@@ -2,6 +2,8 @@
 
 [[Storyline Brainstorming]]
 
+[[Short Stories]]
+
 ***
 
 [[Archives]]
