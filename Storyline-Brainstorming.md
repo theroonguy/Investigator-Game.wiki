@@ -1,11 +1,6 @@
-# Brainstorming
-The story is centered around an investigator, who is incredibly famous and has a massive amount of wealth, and who travels around using a large airship. 
+The story is centered around [an investigator](#the-investigator), who is incredibly famous and has a massive amount of wealth, and who travels around using [[a large airship|The Airship]]. 
 
-**Why does the investigator investigate?** Because of the immense wealth and fame he gains from it.
-
-**What does this character believe?** That he can only work best when he's working alone. That he's more important than the commoners because of his successes in his career.
-
-The story really begins when the investigator realizes his normally well-protected house gets burned down, along with nearly all his possessions and wealth. He sees glimpses of the arsonists before they flee. The investigator's goal then becomes to find out who participated in destroying his life's work and bring them to justice.
+The story really begins when the investigator realizes his normally well-protected [house gets burned down](#the-investigators-house-gets-burnt-down), along with nearly all his possessions and wealth. He sees glimpses of [the arsonists](#anti-investigator-characters) before they flee. The investigator's goal then becomes to find out who participated in destroying his life's work and bring them to justice.
 
 **The problem:** He soon realizes that without his wealth, he cannot do the investigations alone.
 
@@ -13,8 +8,13 @@ The investigator then finds people to work with who can work with low pay, and t
 
 As the investigator finds more of these people and we learn about each one of them, as an audience, we begin to discover that the protagonist is not faultless. 
 
-## **Why was his house burned down?** 
+# Plot Points
+
+## The Investigator's House gets Burnt Down 
 In order for the story to work, the character has to have a flaw that leads to a heavy price. In this case, the heavy price is his house being burnt down, and the flaw is that he works for money and fame. To connect the two dots, there needs to be a reason why the Investigator does something for money instead of doing the opposite action for morality. In this way, the character will grow by the end of the story and fix his flaw, aligning with morality.
+
+### People with their own reasons Plot
+Each person who works together to burn down the house has their own reasons. However, the one person who leads it is the [Bounty Hunter](#bounty-hunter)
 
 ### Wealthy Client Plot
 The Investigator is approached by a wealthy client with a LOT of money to spend on a private investigation. A major theme in the story is the dynamic between the rich and poor, so the client should be requesting something against the poor.
@@ -34,6 +34,19 @@ Because the investigator made a choice that ended up killing hundreds of people.
 The news of the investigator's unfortunate decision to leave the town stranded had begun to spread rapidly. His momentum as a world-famous investigator had suddenly shifted into one of a publicly hated figure. He became unwelcome everywhere. 
 
 **What does the investigator do?** To solve this problem, the investigator realizes that he has to regain the trust of the public. The public tells the Investigator that if he really cared about the commoners, he would give up the airship and do his work next to the people. He does just that, and as he regains the trust of the public, he goes directly back to his investigations. He realizes how his fame and wealth got to his head, and how working with other people is essential to not only be efficient, but also to be kept in check.
+
+# Characters
+## The Investigator
+
+**Why does the investigator investigate?** Because of the immense wealth and fame he gains from it.
+
+**What does this character believe?** That he can only work best when he's working alone. That he's more important than the commoners because of his successes in his career.
+
+## The Killer Queen
+
+## The Lancer
+
+## The Skill Monkey
 
 # Anti-Investigator Characters
 
