@@ -35,5 +35,14 @@ The news of the investigator's unfortunate decision to leave the town stranded h
 
 **What does the investigator do?** To solve this problem, the investigator realizes that he has to regain the trust of the public. The public tells the Investigator that if he really cared about the commoners, he would give up the airship and do his work next to the people. He does just that, and as he regains the trust of the public, he goes directly back to his investigations. He realizes how his fame and wealth got to his head, and how working with other people is essential to not only be efficient, but also to be kept in check.
 
+# Anti-Investigator Characters
+
+These characters make up the group that will eventually burn down the Investigator's house. The plan is that every character has their own reasons for hating the Investigator, and when they all realize they have a common enemy they decide to combine forces to take down the Investigator. Their first move was to burn down his house. Their next is to bring him to justice, or possibly even kill him.
+
+## Bounty Hunter
+Way before the events of the main game, a kid ran away from his home and wandered the streets for days, homeless. He was offered money as long as he was able to complete the task of finding the location of a man, and upon doing so, he was rewarded with it. He continued to take in tasks offered by the man in order to get money and shelter. The man who offered the tasks for money and who gave shelter was part of a group of bounty hunters who hunt corrupt people with too much power. The kid had always aspired to be just like a very famous detective - The Investigator's father.
+
+Later in the timeline, the Investigator's father passes down his airship to him. The kid who grew up with bounty hunters is grown up now. However, he gets news of his fellow bounty hunters being captured by the Investigator. This starts somewhat of a war between the bounty hunters and the police/Investigator. 
+
 # Brain dump
 - Investigator starts off in a train driving across the ocean at sunset. Investigator picks up a newspaper and reads it, seeing the headline as something relating to a natural disaster destroying a town. A man next to him says something about how horrible the incident was. The Investigator knows what he's done, but the audience doesn't. The Investigator feels feels uncomfortable, knowing that what he did was wrong, and so he stands up and takes a walk along the train.
