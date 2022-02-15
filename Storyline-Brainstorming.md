@@ -4,17 +4,58 @@ The story really begins when the investigator realizes his normally well-protect
 
 **The problem:** He soon realizes that without his wealth, he cannot do the investigations alone.
 
-The investigator then finds people to work with who can work with low pay, and they join his team as he looks for each arsonist, one by one.
-
-As the investigator finds more of these people and we learn about each one of them, as an audience, we begin to discover that the protagonist is not faultless. 
+The investigator then finds [people to work with](#investigator-side-characters) who can work with low pay, and they join his team as he looks for each arsonist, one by one. As the investigator finds more of these people and we learn about each one of them, as an audience, we begin to discover that the protagonist is not faultless. 
 
 # Plot Points
 
 ## The Investigator's House gets Burnt Down 
 In order for the story to work, the character has to have a flaw that leads to a heavy price. In this case, the heavy price is his house being burnt down, and the flaw is that he works for money and fame. To connect the two dots, there needs to be a reason why the Investigator does something for money instead of doing the opposite action for morality. In this way, the character will grow by the end of the story and fix his flaw, aligning with morality.
 
-### People with their own reasons Plot
-Each person who works together to burn down the house has their own reasons. However, the one person who leads it is the [Bounty Hunter](#bounty-hunter)
+Each person who works together to burn down the house has their own reasons. However, the one person who leads it is the [Bounty Hunter](#bounty-hunter). In order for this plot to work, every character who works against the Investigator should point out different flaws in the Investigator's personality. As the Bounty Hunter hunts down the corrupt, that already crosses out one flaw. Another flaw should be that of greed. The third flaw is inherently making lots of enemies.
+
+In this plot, they work together to take down the Investigator. However, it is sparked by the Investigator being hired to clear out a group of people in deep poverty who steal food from other people to survive. This is where the second member of the group comes in, who is actually one of the people the Investigator reports.
+
+[Alternate Plots](#alternate-plots)
+
+# Characters
+## The Investigator
+
+**Why does the investigator investigate?** Because of the immense wealth and fame he gains from it.
+
+**What does this character believe?** That he can only work best when he's working alone. That he's more important than the commoners because of his successes in his career.
+
+## Investigator Side Characters
+
+### The Killer Queen
+
+Chatty, people person
+Not really amazing investigator skills, but is essential
+
+### The Lancer
+
+a lil shady
+unusual urge to steal random things (kleptomania?)
+former criminal
+
+### The Skill Monkey
+
+knows many random skills that come into play every now and then.
+
+# Anti-Investigator Characters
+
+These characters make up the group that will eventually burn down the Investigator's house. The plan is that every character has their own reasons for hating the Investigator, and when they all realize they have a common enemy they decide to combine forces to take down the Investigator. Their first move was to burn down his house. Their next is to bring him to justice, or possibly even kill him.
+
+## Bounty Hunter
+Way before the events of the main game, a kid ran away from his home and wandered the streets for days, homeless. He was offered money as long as he was able to complete the task of finding the location of a man, and upon doing so, he was rewarded with it. He continued to take in tasks offered by the man in order to get money and shelter. The man who offered the tasks for money and who gave shelter was part of a group of bounty hunters who hunt corrupt people with too much power. The kid had always aspired to be just like a very famous detective - The Investigator's father.
+
+Later in the timeline, the Investigator's father passes down his airship to him. The kid who grew up with bounty hunters is grown up now. However, he gets news of his fellow bounty hunters being captured by the Investigator. This starts somewhat of a war between the bounty hunters and the police/Investigator. 
+
+## Moral Thief
+
+# Brain dump
+- Investigator starts off in a train driving across the ocean at sunset. Investigator picks up a newspaper and reads it, seeing the headline as something relating to a natural disaster destroying a town. A man next to him says something about how horrible the incident was. The Investigator knows what he's done, but the audience doesn't. The Investigator feels feels uncomfortable, knowing that what he did was wrong, and so he stands up and takes a walk along the train.
+
+# Alternate Plots
 
 ### Wealthy Client Plot
 The Investigator is approached by a wealthy client with a LOT of money to spend on a private investigation. A major theme in the story is the dynamic between the rich and poor, so the client should be requesting something against the poor.
@@ -34,28 +75,3 @@ Because the investigator made a choice that ended up killing hundreds of people.
 The news of the investigator's unfortunate decision to leave the town stranded had begun to spread rapidly. His momentum as a world-famous investigator had suddenly shifted into one of a publicly hated figure. He became unwelcome everywhere. 
 
 **What does the investigator do?** To solve this problem, the investigator realizes that he has to regain the trust of the public. The public tells the Investigator that if he really cared about the commoners, he would give up the airship and do his work next to the people. He does just that, and as he regains the trust of the public, he goes directly back to his investigations. He realizes how his fame and wealth got to his head, and how working with other people is essential to not only be efficient, but also to be kept in check.
-
-# Characters
-## The Investigator
-
-**Why does the investigator investigate?** Because of the immense wealth and fame he gains from it.
-
-**What does this character believe?** That he can only work best when he's working alone. That he's more important than the commoners because of his successes in his career.
-
-## The Killer Queen
-
-## The Lancer
-
-## The Skill Monkey
-
-# Anti-Investigator Characters
-
-These characters make up the group that will eventually burn down the Investigator's house. The plan is that every character has their own reasons for hating the Investigator, and when they all realize they have a common enemy they decide to combine forces to take down the Investigator. Their first move was to burn down his house. Their next is to bring him to justice, or possibly even kill him.
-
-## Bounty Hunter
-Way before the events of the main game, a kid ran away from his home and wandered the streets for days, homeless. He was offered money as long as he was able to complete the task of finding the location of a man, and upon doing so, he was rewarded with it. He continued to take in tasks offered by the man in order to get money and shelter. The man who offered the tasks for money and who gave shelter was part of a group of bounty hunters who hunt corrupt people with too much power. The kid had always aspired to be just like a very famous detective - The Investigator's father.
-
-Later in the timeline, the Investigator's father passes down his airship to him. The kid who grew up with bounty hunters is grown up now. However, he gets news of his fellow bounty hunters being captured by the Investigator. This starts somewhat of a war between the bounty hunters and the police/Investigator. 
-
-# Brain dump
-- Investigator starts off in a train driving across the ocean at sunset. Investigator picks up a newspaper and reads it, seeing the headline as something relating to a natural disaster destroying a town. A man next to him says something about how horrible the incident was. The Investigator knows what he's done, but the audience doesn't. The Investigator feels feels uncomfortable, knowing that what he did was wrong, and so he stands up and takes a walk along the train.
