@@ -1,3 +1,6 @@
 These characters make up the group that will eventually burn down the Investigator's house. The plan is that every character has their own reasons for hating the Investigator, and when they all realize they have a common enemy they decide to combine forces to take down the Investigator. Their first move was to burn down his house. Their next is to bring him to justice, or possibly even kill him.
 
-## Character Brainstorming
+## Bounty Hunter
+Way before the events of the main game, a kid ran away from his home and wandered the streets for days, homeless. He was offered money as long as he was able to complete the task of finding the location of a man, and upon doing so, he was rewarded with it. He continued to take in tasks offered by the man in order to get money and shelter. The man who offered the tasks for money and who gave shelter was part of a group of bounty hunters who hunt corrupt people with too much power. The kid had always aspired to be just like a very famous detective - The Investigator's father.
+
+Later in the timeline, the Investigator's father passes down his airship to him. The kid who grew up with bounty hunters is grown up now. However, he gets news of his fellow bounty hunters being captured by the Investigator. This starts somewhat of a war between the bounty hunters and the police/Investigator. 
