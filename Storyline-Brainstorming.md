@@ -3,6 +3,7 @@
 \- [Storyline Brainstorming](#storyline-brainstorming)<br>
 \- [Characters](#characters)<br>
 \- [Anti-Investigator Characters](#anti-investigator-characters)<br>
+\- [The Groups/Factions](#groupsfactions)<br>
 \- [Alternate Plots](#alternate-plots)
 
 # Storyline Brainstorming
@@ -42,17 +43,21 @@ Another option could be that the Investigator finally realizes his actions right
 ## Investigator Side Characters
 
 ### The Killer Queen
+"The Killer Queen" is a placeholder nickname until an actual name has been decided.
 
-Chatty, people person
-Not really amazing investigator skills, but is essential
+The Killer Queen is a character who works with the Investigator throughout the story. She is charismatic and contrasts with the Investigator by being a people person, who makes interacting with people outside the investigations much more easy, but also gives new opportunities to gain information from people during them. She doesn't necessarily have too many practical uses to directly help with investigations, but she is certainly essential for the team.
+
+One distinct characteristic of hers is that she gets real angry when someone pisses her off. She's been known to strangle people. Every now and then.
 
 ### The Lancer
+"The Lancer" is a placeholder nickname until an actual name has been decided.
 
 a lil shady
 unusual urge to steal random things (kleptomania?)
 former criminal
 
 ### The Skill Monkey
+"The Skill Monkey" is a placeholder nickname until an actual name has been decided.
 
 knows many random skills that come into play every now and then.
 
@@ -69,6 +74,18 @@ Later in the timeline, the Investigator's father passes down his airship to him.
 
 # Brain dump
 - Investigator starts off in a train driving across the ocean at sunset. Investigator picks up a newspaper and reads it, seeing the headline as something relating to a natural disaster destroying a town. A man next to him says something about how horrible the incident was. The Investigator knows what he's done, but the audience doesn't. The Investigator feels feels uncomfortable, knowing that what he did was wrong, and so he stands up and takes a walk along the train.
+
+# Groups/Factions
+
+## The Police/The Investigator (pre-burn)
+
+## Investigator and friends
+
+## Hunters of the Corrupt
+
+## Arsonist Crew
+
+## The Penniless
 
 # Alternate Plots
 
