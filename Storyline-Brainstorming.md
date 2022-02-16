@@ -1,3 +1,12 @@
+### Contents
+
+\- [Storyline Brainstorming](#storyline-brainstorming)<br>
+\- [Characters](#characters)<br>
+\- [Anti-Investigator Characters](#anti-investigator-characters)<br>
+\- [Alternate Plots](#alternate-plots)
+
+# Storyline Brainstorming
+
 The story is centered around [an investigator](#the-investigator), who is incredibly famous and has a massive amount of wealth, and who travels around using [[a large airship|The Airship]]. 
 
 The story really begins when the investigator realizes his normally well-protected [house gets burned down](#the-investigators-house-gets-burnt-down), along with nearly all his possessions and wealth. He sees glimpses of [the arsonists](#anti-investigator-characters) before they flee. The investigator's goal then becomes to find out who participated in destroying his life's work and bring them to justice.
@@ -5,8 +14,6 @@ The story really begins when the investigator realizes his normally well-protect
 **The problem:** He soon realizes that without his wealth, he cannot do the investigations alone.
 
 The investigator then finds [people to work with](#investigator-side-characters) who can work with low pay, and they join his team as he looks for each arsonist, one by one. As the investigator finds more of these people and we learn about each one of them, as an audience, we begin to discover that the protagonist is not faultless. 
-
-# Plot Points
 
 ## The Investigator's House gets Burnt Down 
 In order for the story to work, the character has to have a flaw that leads to a heavy price. In this case, the heavy price is his house being burnt down, and the flaw is that he works for money and fame. To connect the two dots, there needs to be a reason why the Investigator does something for money instead of doing the opposite action for morality. In this way, the character will grow by the end of the story and fix his flaw, aligning with morality.
