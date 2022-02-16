@@ -11,9 +11,17 @@ The investigator then finds [people to work with](#investigator-side-characters)
 ## The Investigator's House gets Burnt Down 
 In order for the story to work, the character has to have a flaw that leads to a heavy price. In this case, the heavy price is his house being burnt down, and the flaw is that he works for money and fame. To connect the two dots, there needs to be a reason why the Investigator does something for money instead of doing the opposite action for morality. In this way, the character will grow by the end of the story and fix his flaw, aligning with morality.
 
+(Bounty Hunter Plot)
+
 Each person who works together to burn down the house has their own reasons. However, the one person who leads it is the [Bounty Hunter](#bounty-hunter). In order for this plot to work, every character who works against the Investigator should point out different flaws in the Investigator's personality. As the Bounty Hunter hunts down the corrupt, that already crosses out one flaw. Another flaw should be that of greed. The third flaw is inherently making lots of enemies.
 
-In this plot, they work together to take down the Investigator. However, it is sparked by the Investigator being hired to clear out a group of people in deep poverty who steal food from other people to survive. This is where the second member of the group comes in, who is actually one of the people the Investigator reports.
+In this plot, they work together to take down the Investigator. However, it is sparked by the Investigator being hired to clear out a group of people in deep poverty who steal food from other people to survive (part of gabe's idea). This is where the second member of the group comes in, who is actually [one of the people the Investigator reports](#moral-thief). The rest of the group is still being figured out. The Investigator gets a threatening note telling him to set the people free, but the Investigator would rather follow the law and keep them there. A few days later, the Investigator finds his house in flames.
+
+The Investigator begins to connect the dots and hunts down each and every member of the group mercilessly, turning them in without any second thoughts. Eventually, the Investigator reaches the Bounty Hunter, and attempts to turn him in as well.
+
+One option here can be that the Bounty Hunter becomes enraged and burns down the airship. This would be the price the Investigator must pay for being greedy at the beginning of the story and throughout the story as he refuses to accept his faults. This could lead to the Investigator finally rethinking his actions and possibly taking the people out of prison. 
+
+Another option could be that the Investigator finally realizes his actions right before he finally captures the Bounty Hunter. He leaves and lets the Bounty Hunter go, and possibly frees the people.
 
 [Alternate Plots](#alternate-plots)
 
