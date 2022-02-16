@@ -77,15 +77,7 @@ Later in the timeline, the Investigator's father passes down his airship to him.
 
 # Groups/Factions
 
-## The Police/The Investigator (pre-burn)
-
-## Investigator and friends
-
-## Hunters of the Corrupt
-
-## Arsonist Crew
-
-## The Penniless
+The list can be found here: [[Worldbuilding#groups-and-factions]]
 
 # Alternate Plots
 
