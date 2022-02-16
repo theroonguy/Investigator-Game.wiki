@@ -1,1 +1,1 @@
-If you want to be able to edit these, you'll have to make a GitHub account and send me your email, and I'll invite you as a collaborator.
+[[Home]] || [[Storyline Brainstorming]] / [[Worldbuilding]] / [[Short Stories]] / [[Background Research]] || [[Archives]]
